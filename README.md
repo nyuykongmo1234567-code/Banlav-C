@@ -6,3 +6,4 @@ This project is a collaboration project develop by two partners using Git and Gi
 ### Contributors
 - Partner A: Colins
 - Partnet B: C.
+edited on gihub
